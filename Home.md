@@ -1,0 +1,1 @@
+Welcome to the Strict-Time wiki! Take a look at the other pages for information on Strict Time
